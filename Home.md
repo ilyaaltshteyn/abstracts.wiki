@@ -6,16 +6,20 @@ Please keep everything organized in a logical way.
 
 ##High-level outline and to-do lists
 See "ideas" section below to contribute more low-level ideas.
+
 1. Collect data
  * *So far*: over 100,000 abstracts collected from PsycNET and citation counts collected for each one from CrossRef.
-1. Analyze data
+2. Analyze data
  1. Decide on a few questions that would be most interesting to ask. 
  2. Collect any more data needed to answer the questions.
  3. Wrangle data into analyzable format.
  4. Analyze and visualize.
-1. Report findings
+3. Report findings
+ 1. Our laziness and the quality of findings can determine output format.
 
 ##Ideas
-Suggested organization for this section: add questions to ask as a numbered list, and specifics about how to answer them as sublists.
+Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
+1. 
 
 ##Links
+Suggested organization: by topic. Use hyperlinks or bit.ly links to keep it pretty please.
