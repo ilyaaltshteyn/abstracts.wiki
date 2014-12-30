@@ -22,4 +22,7 @@ Suggested organization for this section: add suggested questions to ask as a num
 1. 
 
 ##Links
-Suggested organization: by topic. Use hyperlinks or bit.ly links to keep it pretty please.
+Use hyperlinks or bit.ly links to keep it pretty please.
+#Lit review about relevant metascience findings and methods.
+
+#
