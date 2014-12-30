@@ -63,9 +63,10 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
 
 ##Links
 ####Lit review about relevant metascience findings and methods.
-* [Longer papers in astronomy get more citations](http://bit.ly/1wtkOfV)
+* [Longer papers in astronomy get cited more](http://bit.ly/1wtkOfV) - Is the same true of psych papers?
 * [Papers with more references get more citations](http://bit.ly/1BfnFNE)
  * [Critique that claims the reference count-citation count correlation is spurious](http://bit.ly/1xalD23)
+* [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 
 ####Other project-related links
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
