@@ -1,13 +1,13 @@
 #Abstracts project wiki
 
-This wiki acts as a roadmap for the project, to keep ideas organized and public. Please shorten long links with bit.ly and/or hyperlink.
+This wiki acts as a roadmap for the project, to keep ideas organized and public. Please shorten long links with bit.ly and/or hyperlink. Use bolding for things that need to be done. Otherwise, use italics for emphasis.
 
-[High-level outline](#high-level-outline-and-to-do-lists)
+[High-level outline](#high-level-project-outline)
 [Description of data](#description-of-data)
 [Ideas](#ideas)
 [Links](#links)
 
-##High-level outline and to-do lists
+##High-level project outline
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
 2. Analyze data
  1. Decide on a few questions that would be most interesting to ask. 
@@ -23,12 +23,24 @@ Please put lower-level ideas in the "ideas" section.
 
 | Variable   |      Description/Notes |
 |----------|-------------:|
-| Abstract |There are a few that aren't proper abstracts. E.g. "Review of X book" |
+| Abstract |There are a few that aren't proper abstracts. E.g. "Review of X book." |
 | Journal | |
 | Publisher | |
-| Authors | A list of surname, firstname, middle initial. List elements (separate authors) separated by semicolons. **Move into separate columns** |
+| Authors | A list of surname, firstname, middle initial. Authors separated by semicolons. **Separate into multiple columns** |
 | Title | |
-| Date | Formats vary **Regularize formats** |
+| Date | Formats vary. **Regularize formats** |
+| Journal volume | Journals usually have 1 volume per year, with numbering beginning in the journal's first year. |
+| Journal issue | Issue numbers start over from 1 at each new volume. |
+| First page | The first page of the article. Page numbers tend to be continuous through a VOLUME, rather than restarting at each issue. |
+| DOI | Digital object identifier. |
+| Abstract HTML | URL from which abstract was pulled. |
+| Fulltext HTML | URL of the full paper in HTML format. |
+| PDF HTML | URL of the full paper in PDF format. |
+| Language | Language that the paper is in. |
+| Keywords | List of keywords for the paper, separated by semicolons. Many keywords are phrases of several words. **Move into separate columns** |
+| Citation count | Pulled from CrossRef's OpenURL tool. |
+| Editor name | First name of the editor for the journal @ time of paper publication. Pulled from CrossRef's OpenURL tool. Most data is missing in this column. |
+| Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
 
 
 ##Ideas
