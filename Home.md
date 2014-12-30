@@ -23,6 +23,4 @@ Suggested organization for this section: add suggested questions to ask as a num
 
 ##Links
 Use hyperlinks or bit.ly links to keep it pretty please.
-#Lit review about relevant metascience findings and methods.
-
-#
+###Lit review about relevant metascience findings and methods.
