@@ -1,4 +1,4 @@
-#Abstracts wiki
+#Abstracts project wiki
 
 This wiki acts as a roadmap for the project, to keep ideas organized and public. 
 
@@ -15,5 +15,6 @@ Please keep everything organized in a logical way.
 1. Report findings
 
 ##Ideas
+Suggested organization for this section: add questions to ask as a numbered list, and specifics about how to answer them as sublists.
 
 ##Links
