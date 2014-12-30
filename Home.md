@@ -2,10 +2,10 @@
 
 This wiki acts as a roadmap for the project, to keep ideas organized and public. Please shorten long links with bit.ly and/or hyperlink. Use bolding for things that need to be done. Otherwise, use italics for emphasis.
 
-[High-level outline](#high-level-project-outline)
-[Description of data](#description-of-data)
-[Ideas](#ideas)
-[Links](#links)
+*[High-level outline](#high-level-project-outline)*  
+*[Description of data](#description-of-data)*  
+*[Ideas](#ideas)*  
+*[Links](#links)*
 
 ##High-level project outline
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
