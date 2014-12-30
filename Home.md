@@ -48,16 +48,18 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
 
 1. A Google Trends-like analysis for specific topics
  * An interactive tool that lets someone search for any keywords?
+ * Can do the analysis by targeting certain terms (e.g. theories, stats methods). Or, can look at what the most popular topics were for each year, then track their popularity across all years to capture something like "psychology's attention span."
+ * Can do this for theories explaining a particular phenomenon. E.g. aggression-- start with frustration-aggression and move forward through others until you reach the current popular one. This might require looking through a history of psychology book.
 2. Are an author's earlier papers more likely to be cited after they have later highly-cited papers?
-3. It's often hard to assess the quality of a paper. Once a researcher becomes established by having one or a few highly-cited papers, people might start to think that the researcher's earlier work is "better" than they would have otherwise. How could you do this? You could see whether the slope of time X citations for a researcher's early papers increases after the researcher publishes highly-cited papers.
+3. It's often hard to assess the quality of a paper. Once a researcher becomes established by having one or a few highly-cited papers, people might start to think that the researcher's earlier work is "better" than they would have otherwise. You could see whether the slope of time X citations for a researcher's early papers increases after the researcher publishes highly-cited papers.
 4. Look at the number of women first authors vs the total number of women in psychology.
  * What about % of first authors who are women as a function of journal impact factor?
 5. Once someone becomes the editor of a journal, do they end up publishing more frequently in that journal?
 6. # of co authors over time - have people become more collaborative or more individualistic? Similarly can look at # of interdisciplinary collaborations over time - has academia become more specialized?
-7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or less coauthors?
+ * Not sure we could do this last one, because I don't know how we'd get data about what discipline researchers work in.
+7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or fewer coauthors?
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
-10. Look at the popularity of different theories or hypotheses over time for explaining something (eg. aggression) - starting from frustration-aggression all the way to whatever the current popular one is - how does its frequency wax and wane?
 
 ##Links
 ####Lit review about relevant metascience findings and methods.
