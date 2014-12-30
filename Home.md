@@ -10,7 +10,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 
 <hr>
 ##High-level project outline
-1. Collect data -- 65% done as of 4pm on Tuesday Dec 30th.
+1. Collect data
 2. Analyze data
  1. Decide on a few questions that would be most interesting to ask. 
  2. Collect any more data needed to answer the questions.
