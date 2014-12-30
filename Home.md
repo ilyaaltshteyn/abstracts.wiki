@@ -1,7 +1,6 @@
 #Abstracts project wiki
 
 This wiki acts as a roadmap for the project, to keep ideas organized and public. 
-Please keep everything organized in a logical way.
 
 ##High-level outline and to-do lists
 See "ideas" section below to contribute more low-level ideas.
