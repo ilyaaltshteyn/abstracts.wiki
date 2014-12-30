@@ -1,4 +1,4 @@
-[Outline](https://github.com/ilyuh/abstracts/wiki#high-level-project-outline)  
+[Project outline](https://github.com/ilyuh/abstracts/wiki#high-level-project-outline)  
 [Description of data](https://github.com/ilyuh/abstracts/wiki#description-of-data)  
 \-[Basic descriptive stats](https://github.com/ilyuh/abstracts/wiki#basic-descriptive-stats)  
 [Analysis ideas](https://github.com/ilyuh/abstracts/wiki#analysis-ideas)  
