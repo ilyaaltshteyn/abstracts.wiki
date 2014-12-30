@@ -26,6 +26,6 @@ Use hyperlinks or shorten long links with bit.ly to keep it pretty please.
 * [CrossRef Labs description of their OpenURL API](http://labs.crossref.org/openurl/) -- used to grab citation counts and editor names for each abstract.
  - [More info on the above](http://articlemetrics.github.io/docs/crossref/)
 
-*[PsycNET journals that abstracts are pulled from](http://psycnet.apa.org/journals/)
+* [PsycNET journals that abstracts are pulled from](http://psycnet.apa.org/journals/)
 
 ####Links to interesting stuff that's not directly relevant to this project.
