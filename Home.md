@@ -21,10 +21,12 @@ Suggested organization for this section: add suggested questions to ask as a num
 ##Links
 Use hyperlinks or shorten long links with bit.ly to keep it pretty please.
 ####Lit review about relevant metascience findings and methods.
+* [Longer papers in astronomy get more citations](http://bit.ly/1wtkOfV)
+* [Papers with more references get more citations](http://bit.ly/1BfnFNE)
 
 ####Other project-related links
 * [CrossRef Labs description of their OpenURL API](http://labs.crossref.org/openurl/) -- used to grab citation counts and editor names for each abstract.
- - [More info on the above](http://articlemetrics.github.io/docs/crossref/)
+ - [More details about CrossRef OpenURL](http://articlemetrics.github.io/docs/crossref/)
 * [PsycNET journals that abstracts are pulled from](http://psycnet.apa.org/journals/)
 
 ####Links to interesting stuff that's not directly relevant to this project.
