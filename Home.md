@@ -3,16 +3,18 @@
 This wiki acts as a roadmap for the project, to keep ideas organized and public. 
 
 ##High-level outline and to-do lists
-1. Collect data
- * *So far*: over 100,000 abstracts collected from PsycNET and citation counts collected for each one from CrossRef.
+1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
 2. Analyze data
  1. Decide on a few questions that would be most interesting to ask. 
  2. Collect any more data needed to answer the questions.
  3. Analyze and visualize.
 3. Report findings
- 1. Our laziness and the quality of findings can determine output format.
+ * Our laziness and the quality of findings can determine output format.
 
-See "ideas" section to contribute more low-level ideas.
+Please put lower-level ideas in the "ideas" section.
+
+##Description of data
+[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA).
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
