@@ -23,6 +23,7 @@ Use hyperlinks or shorten long links with bit.ly to keep it pretty please.
 ####Lit review about relevant metascience findings and methods.
 * [Longer papers in astronomy get more citations](http://bit.ly/1wtkOfV)
 * [Papers with more references get more citations](http://bit.ly/1BfnFNE)
+ * [Critique that claims the reference count-citation count link is spurious](http://bit.ly/1xalD23)
 
 ####Other project-related links
 * [CrossRef Labs description of their OpenURL API](http://labs.crossref.org/openurl/) -- used to grab citation counts and editor names for each abstract.
