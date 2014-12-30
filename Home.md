@@ -3,8 +3,6 @@
 This wiki acts as a roadmap for the project, to keep ideas organized and public. 
 
 ##High-level outline and to-do lists
-See "ideas" section below to contribute more low-level ideas.
-
 1. Collect data
  * *So far*: over 100,000 abstracts collected from PsycNET and citation counts collected for each one from CrossRef.
 2. Analyze data
@@ -13,7 +11,7 @@ See "ideas" section below to contribute more low-level ideas.
  3. Analyze and visualize.
 3. Report findings
  1. Our laziness and the quality of findings can determine output format.
-
+See "ideas" section to contribute more low-level ideas.
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
 1. A Google Trends-like analysis for specific topics
