@@ -4,7 +4,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 
 * *[High-level outline](#high-level-project-outline)*  
 * *[Description of data](#description-of-data)*  
-* *[Ideas](#ideas)*  
+* *[Analysis ideas](#analysis-ideas)*  
 * *[Links](#links)*  
 
 <hr>
@@ -44,7 +44,7 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
 | Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
 
 
-##Ideas
+##Analysis ideas
 
 1. A Google Trends-like analysis for specific topics
  * An interactive tool that lets someone search for any keywords?
