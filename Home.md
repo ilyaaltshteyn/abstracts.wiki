@@ -66,6 +66,6 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
  * [Critique that claims the reference count-citation count correlation is spurious](http://bit.ly/1xalD23)
 
 ####Other project-related links
-
+* [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
 
 ####Links to interesting stuff that's not directly relevant to this project.
