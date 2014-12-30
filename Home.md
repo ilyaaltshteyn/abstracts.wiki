@@ -1,6 +1,6 @@
 #Abstracts project wiki
 
-This wiki acts as a roadmap for the project, to keep ideas organized and shared. Please shorten long links with bit.ly and/or hyperlink. Use bolding for things that need to be done. Otherwise, use italics for emphasis.
+This wiki acts as a roadmap for the project, to keep ideas organized and shared. Please use hyperlinks. Use bolding for things that need to be done and use italics for emphasis.
 
 * *[High-level outline](#high-level-project-outline)*  
 * *[Description of data](#description-of-data)*  
