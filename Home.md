@@ -14,7 +14,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
 Please put lower-level ideas in the "ideas" section.
 
 ##Description of data
-[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/). 
+[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected from CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/).
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
@@ -29,8 +29,6 @@ Suggested organization for this section: add suggested questions to ask as a num
  * [Critique that claims the reference count-citation count correlation is spurious](http://bit.ly/1xalD23)
 
 ####Other project-related links
-* [CrossRef Labs description of their OpenURL API](http://labs.crossref.org/openurl/) -- used to grab citation counts and editor names for each abstract.
- - [More details about CrossRef OpenURL](http://articlemetrics.github.io/docs/crossref/)
-* [PsycNET journals that abstracts are pulled from](http://psycnet.apa.org/journals/)
+
 
 ####Links to interesting stuff that's not directly relevant to this project.
