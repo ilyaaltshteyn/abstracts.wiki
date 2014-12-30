@@ -22,11 +22,11 @@ Please put lower-level ideas in the "ideas" section.
 [PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected using CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). Citation counts are lower than Google Scholar's citation counts because CrossRef uses a different counting method **(need more info on this)**. We have data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only started in 2014 (we don't have 2014 abstracts), they only had a single volume, or the script hit some error.
 
 | Variable   |      Description/Notes |
-|----------|-------------:|
+|----------|-------------|
 | Abstract |There are a few that aren't proper abstracts. E.g. "Review of X book." |
 | Journal | |
 | Publisher | |
-| Authors | A list of surname, firstname, middle initial. Authors separated by semicolons. **Separate into multiple columns** |
+| Authors | Format is: surname, firstname, middle initial. Authors separated by semicolons. **Separate into multiple columns** |
 | Title | |
 | Date | Formats vary. **Regularize formats** |
 | Journal volume | Journals usually have 1 volume per year, with numbering beginning in the journal's first year. |
@@ -38,8 +38,8 @@ Please put lower-level ideas in the "ideas" section.
 | PDF HTML | URL of the full paper in PDF format. |
 | Language | Language that the paper is in. |
 | Keywords | List of keywords for the paper, separated by semicolons. Many keywords are phrases of several words. **Move into separate columns** |
-| Citation count | Pulled from CrossRef's OpenURL tool. |
-| Editor name | First name of the editor for the journal @ time of paper publication. Pulled from CrossRef's OpenURL tool. Most data is missing in this column. |
+| Citation count | According to CrossRef. |
+| Editor name | According to CrossRef. First name of the editor for the journal @ time of paper publication. Most data is missing in this column. |
 | Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
 
 
@@ -48,7 +48,15 @@ Suggested organization for this section: add suggested questions to ask as a num
 
 1. A Google Trends-like analysis for specific topics
  * An interactive tool that lets someone search for any keywords?
-2. 
+2. Are an author's earlier papers more likely to be cited after they have later highly-cited papers?
+3. It's often hard to assess the quality of a paper. Once a researcher becomes established by having one or a few highly-cited papers, people might start to think that the researcher's earlier work is "better" than they would have otherwise. How could you do this? You could see whether the slope of time X citations for a researcher's early papers increases after the researcher publishes highly-cited papers.
+4. Look at the number of women first authors vs the total number of women in psychology.
+5. Once someone becomes the editor of a journal, do they end up publishing more frequently in that journal?
+6. # of co authors over time - have people become more collaborative or more individualistic? Similarly can look at # of interdisciplinary collaborations over time - has academia become more specialized?
+7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or less coauthors?
+8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
+9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
+10. Look at the popularity of different theories or hypotheses over time for explaining something (eg. aggression) - starting from frustration-aggression all the way to whatever the current popular one is - how does its frequency wax and wane?
 
 ##Links
 ####Lit review about relevant metascience findings and methods.
