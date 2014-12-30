@@ -18,7 +18,6 @@ Please put lower-level ideas in the "ideas" section.
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
-
 1. A Google Trends-like analysis for specific topics
  *An interactive tool that lets someone search for any keywords?
 2. 
