@@ -23,9 +23,13 @@ Please put lower-level ideas in the "ideas" section.
 
 | Variable   |      Description/Notes |
 |----------|-------------:|
-| Abstract |   | There are a few that aren't proper abstracts. E.g. "Review of X book" |
-| Journal |      |   $12 |
-| col 3 is | right-aligned |    $1 |
+| Abstract |There are a few that aren't proper abstracts. E.g. "Review of X book" |
+| Journal | |
+| Publisher | |
+| Authors | A list of surname, firstname, middle initial. List elements (separate authors) separated by semicolons. **Move into separate columns** |
+| Title | |
+| Date | Formats vary **Regularize formats** |
+
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
