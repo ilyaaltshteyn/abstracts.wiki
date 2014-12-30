@@ -1,7 +1,8 @@
 #Abstracts wiki
 
 This wiki acts as a roadmap for the project, to keep ideas organized and public. 
-Keep everything organized in a logical way!
+
+Please keep everything organized in a logical way.
 
 ##High-level outline and to-do lists
 1. Collect data
