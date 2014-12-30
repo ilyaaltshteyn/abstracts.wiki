@@ -19,7 +19,13 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
 Please put lower-level ideas in the "ideas" section.
 
 ##Description of data
-[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected from CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). There is data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only started in 2014 (we don't have 2014 abstracts), they only have 1 issue, or the script hit some error.
+[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected using CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). Citation counts are lower than Google Scholar's citation counts because CrossRef uses a different counting method **(need more info on this)**. We have data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only started in 2014 (we don't have 2014 abstracts), they only had a single volume, or the script hit some error.
+
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+| col 1 is |  left-aligned | $1600 |
+| col 2 is |    centered   |   $12 |
+| col 3 is | right-aligned |    $1 |
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
