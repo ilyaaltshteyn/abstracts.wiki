@@ -46,13 +46,13 @@ Over 170,000 psychology paper abstracts (and related data listed in the table be
 
 
 ##Ideas
-Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
 
 1. A Google Trends-like analysis for specific topics
  * An interactive tool that lets someone search for any keywords?
 2. Are an author's earlier papers more likely to be cited after they have later highly-cited papers?
 3. It's often hard to assess the quality of a paper. Once a researcher becomes established by having one or a few highly-cited papers, people might start to think that the researcher's earlier work is "better" than they would have otherwise. How could you do this? You could see whether the slope of time X citations for a researcher's early papers increases after the researcher publishes highly-cited papers.
 4. Look at the number of women first authors vs the total number of women in psychology.
+ * What about % of first authors who are women as a function of journal impact factor?
 5. Once someone becomes the editor of a journal, do they end up publishing more frequently in that journal?
 6. # of co authors over time - have people become more collaborative or more individualistic? Similarly can look at # of interdisciplinary collaborations over time - has academia become more specialized?
 7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or less coauthors?
