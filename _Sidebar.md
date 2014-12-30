@@ -1,0 +1,1 @@
+[Outline](https://github.com/ilyuh/abstracts/wiki#high-level-project-outline)
