@@ -4,7 +4,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
 [[High-level outline|1]]
 
 
-[1] ##High-level outline and to-do lists
+[1]: ##High-level outline and to-do lists
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
 2. Analyze data
  1. Decide on a few questions that would be most interesting to ask. 
