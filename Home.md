@@ -22,5 +22,9 @@ Suggested organization for this section: add suggested questions to ask as a num
 1. 
 
 ##Links
-Use hyperlinks or bit.ly links to keep it pretty please.
-#####Lit review about relevant metascience findings and methods.
+Use hyperlinks or shorten long links with bit.ly to keep it pretty please.
+####Lit review about relevant metascience findings and methods.
+
+####Other project-related links
+* [CrossRef Labs description of their OpenURL API](http://labs.crossref.org/openurl/) -- used to grab citation counts and editor names for each abstract.
+####Links to interesting stuff that's not directly relevant to this project.
