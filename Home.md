@@ -1,7 +1,11 @@
 #Abstracts project wiki
 
 This wiki acts as a roadmap for the project, to keep ideas organized and public. Please shorten long links with bit.ly and/or hyperlink.
+
 [High-level outline](#high-level-outline-and-to-do-lists)
+[Description of data](#description-of-data)
+[Ideas](#ideas)
+[Links](#links)
 
 ##High-level outline and to-do lists
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
