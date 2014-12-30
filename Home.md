@@ -11,7 +11,9 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
  3. Analyze and visualize.
 3. Report findings
  1. Our laziness and the quality of findings can determine output format.
+
 See "ideas" section to contribute more low-level ideas.
+
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
 1. A Google Trends-like analysis for specific topics
