@@ -62,13 +62,13 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
 
 ##Links
-####Lit review about relevant metascience findings and methods.
+####Lit review about relevant metascience findings and methods:
 * [Longer papers in astronomy get cited more](http://bit.ly/1wtkOfV) - Is the same true of psych papers?
 * [Papers with more references get more citations](http://bit.ly/1BfnFNE)
  * [Critique that claims the reference count-citation count correlation is spurious](http://bit.ly/1xalD23)
 * [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 
-####Other project-related links
+####Other project-related links:
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
 
-####Links to interesting stuff that's not directly relevant to this project.
+####Links to interesting stuff that's not directly relevant to this project:
