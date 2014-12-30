@@ -5,7 +5,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
 >*[High-level outline](#high-level-project-outline)*  
 >*[Description of data](#description-of-data)*  
 >*[Ideas](#ideas)*  
->*[Links](#links)*
+>*[Links](#links)*  
 <hr>
 ##High-level project outline
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
