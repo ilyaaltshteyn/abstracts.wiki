@@ -1,6 +1,6 @@
 #Abstracts project wiki
 
-This wiki acts as a roadmap for the project, to keep ideas organized and public. 
+This wiki acts as a roadmap for the project, to keep ideas organized and public. Please shorten long links with bit.ly and/or hyperlink.
 
 ##High-level outline and to-do lists
 1. Collect data -- 65% done as of 2pm on Tuesday Dec 30th.
@@ -14,7 +14,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and public.
 Please put lower-level ideas in the "ideas" section.
 
 ##Description of data
-[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA).
+[PsycNET](psycnet.apa.org) is a network of psychology journal databases, run by the American Pscyhological Association (APA). Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/). 
 
 ##Ideas
 Suggested organization for this section: add suggested questions to ask as a numbered list, and specifics about how to answer them as sublists.
@@ -23,7 +23,6 @@ Suggested organization for this section: add suggested questions to ask as a num
 2. 
 
 ##Links
-Use hyperlinks or shorten long links with bit.ly to keep it pretty please.
 ####Lit review about relevant metascience findings and methods.
 * [Longer papers in astronomy get more citations](http://bit.ly/1wtkOfV)
 * [Papers with more references get more citations](http://bit.ly/1BfnFNE)
