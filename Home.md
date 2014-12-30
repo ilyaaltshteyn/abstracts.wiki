@@ -43,6 +43,10 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
 | Editor name | According to CrossRef. First name of the editor for the journal @ time of paper publication. Most data is missing in this column. |
 | Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
 
+####Basic summary stats:
+17X,XXX abstracts available from 100 journals.
+Graph of distribution of # of papers per journal.
+
 
 ##Analysis ideas
 
