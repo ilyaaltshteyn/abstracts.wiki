@@ -61,7 +61,7 @@ Graph of distribution of # of papers per journal.
 3. It's often hard to assess the quality of a paper. Once a researcher becomes established by having one or a few highly-cited papers, people might start to think that the researcher's earlier work is "better" than they would have otherwise. You could see whether the slope of time X citations for a researcher's early papers increases after the researcher publishes highly-cited papers.
 4. See how the % of first authors who are women compares with the % of psych researchers who are women, and how this changes over time. Or maybe just: % of first authors who are women compared to % of second authors who are women. 
  * What about % of first authors who are women as a function of journal impact factor?
- * Maybe the cleanest way we have so far: compare likelihood that the first author is a woman to likelihood that a second author is a woman.
+ * Clean way: compare likelihood that the first author is a woman to likelihood that a second author is a woman.
 5. Once someone becomes the editor of a journal, do they end up publishing more frequently in that journal?
 6. # of co authors over time - have people become more collaborative or more individualistic? Similarly can look at # of interdisciplinary collaborations over time - has academia become more specialized?
  * Not sure we could do this last one, because I don't know how we'd get data about what discipline researchers work in.
