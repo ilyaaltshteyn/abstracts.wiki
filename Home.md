@@ -21,7 +21,7 @@ This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 Please put lower-level ideas in the "ideas" section.
 
 ##Description of data
-Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org)-- a network of psychology journal databases run by the APA. Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected using CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). Citation counts are lower than Google Scholar's citation counts because CrossRef uses a different counting method **(need more info on this)**. We have data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only had a single volume, or the script hit some error.
+171,810 psychology paper abstracts collected from [PsycNET](psycnet.apa.org)-- a network of psychology journal databases run by the APA. Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected using CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). Citation counts are lower than Google Scholar's citation counts because CrossRef uses a different counting method **(need more info on this)**. We have data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only had a single volume, or the script hit some error.
 
 | Variable   |      Description/Notes |
 |----------|-------------|
@@ -46,7 +46,7 @@ Over 170,000 psychology paper abstracts collected from [PsycNET](psycnet.apa.org
   
 ######Basic descriptive stats:
 **Fill this section in once all data is collected**  
-17X,XXX abstracts available from 100 journals.
+171,810 abstracts from 100 journals.
 Graph of distribution of # of papers per journal.
 
 
