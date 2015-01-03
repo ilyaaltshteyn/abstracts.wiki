@@ -45,7 +45,7 @@ Please put lower-level ideas in the "ideas" section.
 | Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
   
 ######Basic descriptive stats:
-**Fill this section in once all data is collected**  
+**Run descriptive stats and put results here**
 171,810 abstracts from 100 journals.
 Graph of distribution of # of papers per journal.
 
