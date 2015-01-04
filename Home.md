@@ -47,7 +47,12 @@ Please put lower-level ideas in the "ideas" section.
 ######Basic descriptive stats:
 **Run descriptive stats and put results here**  
 171,810 abstracts from 100 journals.
-Graph of distribution of # of papers per journal.
+Mean abstract count per journal = 1718.10
+Stdev abstract count = 2734.35
+Min abstract count = 9 in the journal 'BAH'
+Max abstract count = 12032 in the journal 'AMP'
+
+Graph of distribution of # of papers per journal:
 
 
 
