@@ -1,6 +1,6 @@
 #Abstracts project wiki
 
-This wiki acts as a roadmap for the project, to keep ideas organized and shared. If editing, please use hyperlinks, bold things that need to be done and use italics for emphasis.
+This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 
 * *[High-level outline](#high-level-project-outline)*  
 * *[Description of data](#description-of-data)*
@@ -9,18 +9,8 @@ This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 * *[Links](#links)*  
 
 <hr>
-##High-level project outline
-1. Collect data-- All done.
-2. Analyze data
- 1. Decide on a few questions that would be most interesting to ask. 
- 2. Collect any more data needed to answer the questions.
- 3. Analyze and visualize.
-3. Report findings
- * Our laziness and the quality of findings can determine output format.
+##Description of data  
 
-Please put lower-level ideas in the "ideas" section.
-
-##Description of data
 171,810 psychology paper abstracts collected from [PsycNET](psycnet.apa.org)-- a network of psychology journal databases run by the APA. Abstract urls were collected from [the journals in the network](http://psycnet.apa.org/journals/), from the first issue available to the last issue from 2013. Citation counts were collected using CrossRef's [OpenURL tool](http://labs.crossref.org/openurl/). More details on that tool [here](http://articlemetrics.github.io/docs/crossref/). Citation counts are lower than Google Scholar's citation counts because CrossRef uses a different counting method **(need more info on this)**. We have data from exactly 100 journals, out of a total 113 journals in the network. There is no data for some journals because they only had a single volume, or the script hit some error.
 
 | Variable   |      Description/Notes |
