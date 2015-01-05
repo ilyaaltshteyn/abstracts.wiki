@@ -37,13 +37,13 @@ This wiki acts as a roadmap for the project, to keep ideas organized and shared.
 #####Basic descriptive stats:
 
 171,810 abstracts from 100 journals.  
-Mean abstract count per journal = 1718.10  
-Stdev abstract count = 2734.35  
-Min abstract count = 9 in the journal 'BAH'  
-Max abstract count = 12032 in the journal 'AMP'  
+Mean abstract count per journal = 1,718.10  
+Stdev abstract count = 2,734.35  
+Smallest number of abstracts in a single journal = 9
+Largest number in a single journal = 12,032  
 
 
-![Graph of distribution of # of papers per journal](https://dl.dropboxusercontent.com/s/c6s0t6ubdcsu5c1/distribution%20of%20abstracts%20across%20journals.jpg?dl=0)
+![Distribution of # of papers per journal](https://dl.dropboxusercontent.com/s/c6s0t6ubdcsu5c1/distribution%20of%20abstracts%20across%20journals.jpg?dl=0)
 
 
 
