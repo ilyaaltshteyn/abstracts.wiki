@@ -43,7 +43,7 @@ Min abstract count = 9 in the journal 'BAH'
 Max abstract count = 12032 in the journal 'AMP'  
 
 
-![Graph of distribution of # of papers per journal](https://dl.dropboxusercontent.com/s/fm1o8afl4ds4kil/distribution%20of%20abstracts%20across%20journals.jpg?dl=0)
+![Graph of distribution of # of papers per journal](https://dl.dropboxusercontent.com/s/c6s0t6ubdcsu5c1/distribution%20of%20abstracts%20across%20journals.jpg?dl=0)
 
 
 
