@@ -44,8 +44,8 @@ Please put lower-level ideas in the "ideas" section.
 | Editor name | According to CrossRef. First name of the editor for the journal @ time of paper publication. Most data is missing in this column. |
 | Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
   
-######Basic descriptive stats:
-**Run descriptive stats and put results here**  
+#####Basic descriptive stats:
+
 171,810 abstracts from 100 journals.  
 Mean abstract count per journal = 1718.10  
 Stdev abstract count = 2734.35  
