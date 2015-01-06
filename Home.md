@@ -72,15 +72,15 @@ The dataset includes author names for all abstracts. We can determine the likely
 **How do we determine the sex of names?**  
 So far, I have seriously considered only 2 tools, because they are straightforward to use and there are pretty clear descriptions of how they work. The tool I chose is [SexMachine (0.1.1)](https://pypi.python.org/pypi/SexMachine/), which uses a database of about 40,000 names. These names were manually coded, many of them by native speakers of the language they're from. The Python SexMachine module assigns gender by pulling from a local database. The alternative tool, that I chose not to use, is [Genderize](http://genderize.io/). Genderize uses an API. I chose not to use it because it currently contains only 12,122 names, because API requests will likely be much slower than requests to a database on my own harddrive, and because the API usage is limited to 2,500 requests per day. Genderize gives you the option to send several requests as one, but I'm not sure if this marks multiple hits against the daily rate limit.  
 
-**Some Qs to answer:**
-1. How many names were identified as either *male* or *female*? 
-2. Summary stat: How many unique first name/last name combos do we have in the dataset?
- * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
-3. How does the gender breakdown of publishing psychologists change over time?
-4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
+**Some Qs to answer:**  
+1. How many names were identified as either *male* or *female*?   
+2. Summary stat: How many unique first name/last name combos do we have in the dataset?   
+ * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.    
+3. How does the gender breakdown of publishing psychologists change over time?    
+4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?     
  * I think we should do both: get base rates, and do the woman | first author/second author vs man | first author/second author. They are two ways of getting at the same question - it would be interesting to see if they gave the same answer. 
-5.  How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)
- * **I think this is a really cool one to do**
+5.  How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)    
+ * **I think this is a really cool one to do**    
 6. What can these measures tell us, and what can't they tell us?
 
 ##Links
