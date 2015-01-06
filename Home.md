@@ -78,7 +78,8 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
    * This is just a liberal estimate of the total number of different researchers, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
  3. How does the gender breakdown of publishing psychologists change over time?
  4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
- 5. What can these measures tell us, and what can't they tell us?
+ 5. **Do papers with female first authors get cited less than papers with male first authors, controlling for journal impact factor?**
+ 6. What can these measures tell us, and what can't they tell us?
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
