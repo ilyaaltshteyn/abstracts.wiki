@@ -74,15 +74,13 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 
 **Some Qs to answer:**  
 1. How many names were identified as either *male* or *female*?   
-2. Summary stat: How many unique first name/last name combos do we have in the dataset?   
- * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.    
-
-3. How does the gender breakdown of publishing psychologists change over time?    
-4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?     
- * I think we should do both: get base rates, and do the woman | first author/second author vs man | first author/second author. They are two ways of getting at the same question - it would be interesting to see if they gave the same answer. 
-
-5.  How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)    
- * **I think this is a really cool one to do**    
+2. Summary stat: How many unique first name/last name combos do we have in the dataset?
+ * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
+3. How does the gender breakdown of publishing psychologists change over time?
+4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
+ * I think we should do both: get base rates, and do the woman | first author/second author vs man | first author/second author. They are two ways of getting at the same question - it would be interesting to see if they gave the same answer.
+5. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)    
+ * **I think this is a really cool one to do**
 6. What can these measures tell us, and what can't they tell us?
 
 ##Links
