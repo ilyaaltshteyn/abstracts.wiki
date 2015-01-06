@@ -75,7 +75,7 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 **Some Qs to answer:**  
  1. How many names were identified as either *male* or *female*? 
  2. Summary stat: How many unique first name/last name combos do we have in the dataset?
-  * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
+   * This is just a liberal estimate of the total number of different researchers, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
  3. How does the gender breakdown of publishing psychologists change over time?
  4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
  5. What can these measures tell us, and what can't they tell us?
