@@ -73,13 +73,16 @@ The dataset includes author names for all abstracts. We can determine the likely
 So far, I have seriously considered only 2 tools, because they are straightforward to use and there are pretty clear descriptions of how they work. The tool I chose is [SexMachine (0.1.1)](https://pypi.python.org/pypi/SexMachine/), which uses a database of about 40,000 names. These names were manually coded, many of them by native speakers of the language they're from. The Python SexMachine module assigns gender by pulling from a local database. The alternative tool, that I chose not to use, is [Genderize](http://genderize.io/). Genderize uses an API. I chose not to use it because it currently contains only 12,122 names, because API requests will likely be much slower than requests to a database on my own harddrive, and because the API usage is limited to 2,500 requests per day. Genderize gives you the option to send several requests as one, but I'm not sure if this marks multiple hits against the daily rate limit.  
 
 **Some Qs to answer:**  
- 1. How many names were identified as either *male* or *female*? 
+ 1. How many names were identified as either *male* or *female*?
  2. Summary stat: How many unique first name/last name combos do we have in the dataset?
    * This is just a liberal estimate of the total number of different researchers, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
  3. How does the gender breakdown of publishing psychologists change over time?
  4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
  5. Do papers with female first authors get cited less than papers with male first authors, controlling for journal impact factor?
- 6. What can these measures tell us, and what can't they tell us?
+ 6. What can these measures tell us, and what can't they tell us?  
+
+*Initial findings:*  
+In papers with more than 1 author, which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% of first authors are women and 33.2% of second authors are women. This is across all years. **Graph these numbers by year, and also look @ just papers with 3+ authors**
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
