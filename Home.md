@@ -90,7 +90,7 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 * [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)
  * Gender composition of psychology:
    * [2007 APA article](http://www.apa.org/monitor/jun07/changing.aspx)
-   * [2011 APA article](http://www.apa.org/gradpsych/2011/01/cover-men.aspx)
+   * [2011 APA article](http://www.apa.org/gradpsych/2011/01/cover-men.aspx)  
 
 
 ####Other project-related links:
