@@ -1,6 +1,6 @@
 #Abstracts project wiki
 
-This wiki acts as a roadmap for the project, to keep ideas organized and shared.
+This wiki acts as a roadmap and notes repository for the project.
 
 * *[High-level outline](#high-level-project-outline)*  
 * *[Description of data](#description-of-data)*
