@@ -64,6 +64,7 @@ Largest number in a single journal = 12,032
 7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or fewer coauthors?
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
+10. How has the frequency of published replications changed over time?
 
 
 ##Topic 1: Sexism in academia
