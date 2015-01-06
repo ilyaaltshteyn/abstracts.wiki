@@ -82,12 +82,12 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  6. What can these measures tell us, and what can't they tell us?  
 
 *Initial findings:*  
-1. In papers with a first author with a hard gender (n = 130,236): women are first author on 20.3% (10,127/49,869) of single-author papers, 29.3% (11,041/37,688) of two-author papers, 32.3% (6,867/21,239) of 3-author papers, 37.0% (3,983/10,772) of 4-author papers, 39.0% (2,022/5,182) of 5-author papers, 42.0% (2,303/5,486) of 6+ author papers. 
-2. In papers with more than 1 author (n = 69,590), which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% (22,581) of first authors are women and 33.2% (23,116) of second authors are women. This is across all years. **Graph these numbers by year**  
-3. For papers with 3 or more authors (n = 36,441), which have both a first author and a third author with a hard gender, 35.4% (12,887) of first authors are women and 37.7% (13,737) of third authors are women. **Look @ 'obscure' authorships -- ones that get lost in between other names. For example, second authors in 3-author papers, or 3rd authors in 4+ author papers**  
+ 1. In papers with a first author with a hard gender (n = 130,236): women are first author on 20.3% (10,127/49,869) of single-author papers, 29.3% (11,041/37,688) of two-author papers, 32.3% (6,867/21,239) of 3-author papers, 37.0% (3,983/10,772) of 4-author papers, 39.0% (2,022/5,182) of 5-author papers, 42.0% (2,303/5,486) of 6+ author papers. 
+ 2. In papers with more than 1 author (n = 69,590), which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% (22,581) of first authors are women and 33.2% (23,116) of second authors are women. This is across all years. **Graph these numbers by year**  
+ 3. For papers with 3 or more authors (n = 36,441), which have both a first author and a third author with a hard gender, 35.4% (12,887) of first authors are women and 37.7% (13,737) of third authors are women. **Look @ 'obscure' authorships -- ones that get lost in between other names. For example, second authors in 3-author papers, or 3rd authors in 4+ author papers**  
 *OBSCURE AUTHORS:* 
-1. In papers with 4 or more authors (n = 18,201), which have both a first author and a THIRD author with a hard gender, 38.5% (7,008) of first authors are women and 43.0% (7,835) of third authors are women. **This is more promising... Get the fourth/fifth/sixth authors split up so you can look at more "obscure authorship" stuff.**  
-2. In papers with 5 or more authors (keep in mind, this is overlapping with papers with 4 or more authors!) (n = 9,005), which have both a first author and a THIRD author with a hard gender, 40.3% (3,625) of first authors are female and 45.4% (4,088) of third authors are female.
+ 1. In papers with 4 or more authors (n = 18,201), which have both a first author and a THIRD author with a hard gender, 38.5% (7,008) of first authors are women and 43.0% (7,835) of third authors are women. **This is more promising... Get the fourth/fifth/sixth authors split up so you can look at more "obscure authorship" stuff.**  
+ 2. In papers with 5 or more authors (keep in mind, this is overlapping with papers with 4 or more authors!) (n = 9,005), which have both a first author and a THIRD author with a hard gender, 40.3% (3,625) of first authors are female and 45.4% (4,088) of third authors are female.
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
