@@ -94,7 +94,7 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 * [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 * [Strategies for increasing citation frequency paper pdf](http://www.ccsenet.org/journal/index.php/ies/article/viewFile/30366/18385) - Discusses 33 variables that correlate with citation frequency. *Replicate some of these?*
 * [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)  
-* [Replications in Psychology - 100 Papers over 100 Years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
+* [Replications in Psychology - 100 Journals over 100 Years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
 
 ####Other project-related links:
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
