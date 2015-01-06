@@ -64,9 +64,7 @@ Largest number in a single journal = 12,032
 7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or fewer coauthors?
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
-10. How has the frequency of published replications changed over time?
- * This paper did this exact analysis ([Replications in Psychology - 100 Journals over 100 years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
-
+10. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)
 
 ##Topic 1: Sexism in academia
 The dataset includes author names for all abstracts. We can determine the likely gender of most names and answer some questions. For example, we can look at the likelihood of a paper's first author being a woman compared to the likelihood of a paper's second or third author being a woman. This way we hold constant the base rates of men and women in psychology, and look just at who is given the coveted first author spot. See below for more questions.  
@@ -74,17 +72,13 @@ The dataset includes author names for all abstracts. We can determine the likely
 **How do we determine the sex of names?**  
 So far, I have seriously considered only 2 tools, because they are straightforward to use and there are pretty clear descriptions of how they work. The tool I chose is [SexMachine (0.1.1)](https://pypi.python.org/pypi/SexMachine/), which uses a database of about 40,000 names. These names were manually coded, many of them by native speakers of the language they're from. The Python SexMachine module assigns gender by pulling from a local database. The alternative tool, that I chose not to use, is [Genderize](http://genderize.io/). Genderize uses an API. I chose not to use it because it currently contains only 12,122 names, because API requests will likely be much slower than requests to a database on my own harddrive, and because the API usage is limited to 2,500 requests per day. Genderize gives you the option to send several requests as one, but I'm not sure if this marks multiple hits against the daily rate limit.  
 
-**Some Qs to answer:**  
-
-1. How many names were identified as either *male* or *female*?
-2. Summary stat: How many unique first name/last name combos do we have in the dataset? 
- * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data. 
+**Some Qs to answer:**
+1. How many names were identified as either *male* or *female*? 
+2. Summary stat: How many unique first name/last name combos do we have in the dataset?
+ * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
 3. How does the gender breakdown of publishing psychologists change over time?
-4. How does the likelihood that a first author is female compare to the likelihood that the second author is female? How does this change over time?
- * I think we should also do base rates at some point. Could be an alternative way of testing the same hypothesis
-5. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)    
- * **I think this is a really cool one to do**
-6. What can these measures tell us, and what can't they tell us?
+4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
+5. What can these measures tell us, and what can't they tell us?
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
@@ -93,8 +87,11 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  * [Critique that claims the reference count-citation count correlation is spurious](http://bit.ly/1xalD23)
 * [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 * [Strategies for increasing citation frequency paper pdf](http://www.ccsenet.org/journal/index.php/ies/article/viewFile/30366/18385) - Discusses 33 variables that correlate with citation frequency. *Replicate some of these?*
-* [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)  
-* [Replications in Psychology - 100 Journals over 100 Years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
+* [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)
+*Gender composition of psychology:
+  * [2007 APA article](http://www.apa.org/monitor/jun07/changing.aspx)
+  * [2011 APA article](http://www.apa.org/gradpsych/2011/01/cover-men.aspx)
+
 
 ####Other project-related links:
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
