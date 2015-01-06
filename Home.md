@@ -65,6 +65,7 @@ Largest number in a single journal = 12,032
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
 10. How has the frequency of published replications changed over time?
+ * This paper did this exact analysis ([Replications in Psychology - 100 Journals over 100 years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
 
 
 ##Topic 1: Sexism in academia
@@ -93,6 +94,7 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 * [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 * [Strategies for increasing citation frequency paper pdf](http://www.ccsenet.org/journal/index.php/ies/article/viewFile/30366/18385) - Discusses 33 variables that correlate with citation frequency. *Replicate some of these?*
 * [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)  
+* [Replications in Psychology - 100 Papers over 100 Years](http://pps.sagepub.com/content/7/6/537.full.pdf+html)
 
 ####Other project-related links:
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
