@@ -82,7 +82,8 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  6. What can these measures tell us, and what can't they tell us?  
 
 *Initial findings:*  
-In papers with more than 1 author, which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% of first authors are women and 33.2% of second authors are women. This is across all years. **Graph these numbers by year, and also look @ just papers with 3+ authors**
+In papers with more than 1 author, which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% of first authors are women and 33.2% of second authors are women. This is across all years. **Graph these numbers by year**  
+For papers with 3 or more authors, which have both a first author and a third author with a hard gender, 35.4% of first authors are women and 37.7% of third authors are women. **Look @ 'obscure' authorships -- ones that get lost in between other names. For example, second authors in 3-author papers, or 3rd authors in 4+ author papers**
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
