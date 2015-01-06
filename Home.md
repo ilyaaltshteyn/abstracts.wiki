@@ -32,7 +32,7 @@ This wiki acts as a roadmap and notes repository for the project.
 | Keywords | List of keywords for the paper, separated by semicolons. Many keywords are phrases of several words. **Move into separate columns** |
 | Citation count | According to CrossRef. |
 | Editor name | According to CrossRef. First name of the editor for the journal @ time of paper publication. Most data is missing in this column. |
-| Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. |
+| Editor surname | Last name of the editor. Data missing everywhere that Editor name is missing. There are editor surnames for 460 abstracts, with 178 unique surnames. |
   
 #####Basic descriptive stats:
 
