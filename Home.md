@@ -88,9 +88,9 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 * [Trends of research topics in Ev Psych.](http://bit.ly/1tpfMGI) - Also shows that citing more papers leads to more citations.
 * [Strategies for increasing citation frequency paper pdf](http://www.ccsenet.org/journal/index.php/ies/article/viewFile/30366/18385) - Discusses 33 variables that correlate with citation frequency. *Replicate some of these?*
 * [A paper that does a Google ngrams-like analysis on articles from the journal Cognition](http://www.sciencedirect.com/science/article/pii/S0010027714002261)
- * Gender composition of psychology:  
-   1 [2007 APA article](http://www.apa.org/monitor/jun07/changing.aspx)  
-   2 [2011 APA article](http://www.apa.org/gradpsych/2011/01/cover-men.aspx)  
+* Gender composition of psychology:
+ * [2007 APA article](http://www.apa.org/monitor/jun07/changing.aspx)  
+ * [2011 APA article](http://www.apa.org/gradpsych/2011/01/cover-men.aspx)  
 
 ####Other project-related links:
 * [What DOIs are and aren't](http://www.carlboettiger.info/2013/06/03/DOI-citable.html)
