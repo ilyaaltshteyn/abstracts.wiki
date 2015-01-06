@@ -79,6 +79,7 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data. 
 3. How does the gender breakdown of publishing psychologists change over time?
 4. How does the likelihood that a first author is female compare to the likelihood that the second author is female? How does this change over time?
+ * I think we should also do base rates at some point. Could be an alternative way of testing the same hypothesis
 5. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)    
  * **I think this is a really cool one to do**
 6. What can these measures tell us, and what can't they tell us?
