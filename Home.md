@@ -64,7 +64,7 @@ Largest number in a single journal = 12,032
 7. # of co authors vs journal impact factor - do higher IF journals publish article swith more or fewer coauthors?
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
-10. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)
+
 
 ##Topic 1: Sexism in academia
 The dataset includes author names for all abstracts. We can determine the likely gender of most names and answer some questions. For example, we can look at the likelihood of a paper's first author being a woman compared to the likelihood of a paper's second or third author being a woman. This way we hold constant the base rates of men and women in psychology, and look just at who is given the coveted first author spot. See below for more questions.  
@@ -78,7 +78,10 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  * This is just an estimate, because I've removed middle initials from the data. Verify the estimate by running the same analysis with middle initials included (as optional parameter, bc people don't always publish with their name in the same format) on a subset of the data.
 3. How does the gender breakdown of publishing psychologists change over time?
 4. How does the likelihood that a first author is female compare to the likelihood that a second author is female? How does this change over time?
-5. What can these measures tell us, and what can't they tell us?
+ * I think we should do both: get base rates, and do the woman | first author/second author vs man | first author/second author. They are two ways of getting at the same question - it would be interesting to see if they gave the same answer. 
+5.  How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)
+ **** *I think this is a really cool one to do ****
+6. What can these measures tell us, and what can't they tell us?
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
