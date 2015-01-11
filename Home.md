@@ -18,9 +18,9 @@ This wiki acts as a roadmap and notes repository for the project.
 | Abstract |There are a few that aren't proper abstracts. E.g. "Review of X book." |
 | Journal | |
 | Publisher | |
-| Authors | Format is: surname, firstname, middle initial. Authors separated by semicolons. **Separate into multiple columns** |
+| Authors | Format is: surname, firstname, middle initial. Authors separated by semicolons. |
 | Title | |
-| Date | Formats vary. **Regularize formats** |
+| Date | Formats vary in original column, but years have been moved into a new column called 'year' |
 | Journal volume | Journals usually have 1 volume per year, with numbering beginning in the journal's first year. |
 | Journal issue | Issue numbers start over from 1 at each new volume. |
 | First page | The first page of the article. Page numbers tend to be continuous through a VOLUME, rather than restarting at each issue. |
@@ -84,7 +84,11 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 *Initial findings:*  
  1. There is a positive correlation between author count and likelihood of first author being female. In papers with a first author with a hard gender (n = 130,236): women are first author on 20.3% (10,127/49,869) of single-author papers, 29.3% (11,041/37,688) of two-author papers, 32.3% (6,867/21,239) of 3-author papers, 37.0% (3,983/10,772) of 4-author papers, 39.0% (2,022/5,182) of 5-author papers, 42.0% (2,303/5,486) of 6+ author papers. 
  2. In papers with more than 1 author (n = 69,590), which have both a first author and a second author with a hard gender (either 'male' or 'female'), 32.4% (22,581) of first authors are women and 33.2% (23,116) of second authors are women. This is across all years. **Graph these numbers by year**  
- 3. For papers with 3 or more authors (n = 36,441), which have both a first author and a third author with a hard gender, 35.4% (12,887) of first authors are women and 37.7% (13,737) of third authors are women. **Look @ 'obscure' authorships -- ones that get lost in between other names. For example, second authors in 3-author papers, or 3rd authors in 4+ author papers**  
+ 3. For papers with 3 or more authors (n = 36,441), which have both a first author and a third author with a hard gender, 35.4% (12,887) of first authors are women and 37.7% (13,737) of third authors are women. **Look @ 'obscure' authorships -- ones that get lost in between other names. For example, second authors in 3-author papers, or 3rd authors in 4+ author papers**
+4. These rough drafts of graphs show sexism change over time:
+![Rough draft graph 1](https://dl.dropboxusercontent.com/s/hazt5jfpm6p3szu/first_second_3plus_auth.jpg?dl=0)
+![Rough draft graph 2](https://dl.dropboxusercontent.com/s/99bgformiy7ps0f/first_third_4plus_auth.jpg?dl=0)  
+
 
 *OBSCURE AUTHORS:* 
  1. In papers with 4 or more authors (n = 18,201), which have both a first author and a THIRD author with a hard gender, 38.5% (7,008) of first authors are women and 43.0% (7,835) of third authors are women. **This is more promising... Get the fourth/fifth/sixth authors split up so you can look at more "obscure authorship" stuff.**  
