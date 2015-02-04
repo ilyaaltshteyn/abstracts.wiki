@@ -65,6 +65,7 @@ Largest number in a single journal = 12,032
 8. Are some journals leaders in new topics while others follow suit, or are all journals equally likely to start publishing about a new topic at the same time (eg. ev psych - did it become generally accepted in psych journals or did it start with one (psych science or something) and spread from there?
 9. Cultural evolution of pretty-arbitrary things: length of abstract, length of title, does the title have a ? in it, does the title have a semi-colon in it, etc. Can also look at the length of articles themselves - have they gotten shorter or longer over time?
 10. How does editor sex affect who publishes papers in that journal? (eg. women may be less likely to get their papers published when the editors are male)
+11. Something about the age of the authors at publication - are younger scientists more likely to use certain words in the abstract? Get their work published in lower/higher impact journals? Be first / last author?
 
 ##Topic 1: Sexism in academia
 The dataset includes author names for all abstracts. We can determine the likely gender of most names and answer some questions. For example, we can look at the likelihood of a paper's first author being a woman compared to the likelihood of a paper's second or third author being a woman. This way we hold constant the base rates of men and women in psychology, and look just at who is given the coveted first author spot. See below for more questions.  
