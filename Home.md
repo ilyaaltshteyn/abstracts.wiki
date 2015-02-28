@@ -89,7 +89,8 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  4. These rough drafts of graphs show sexism change over time:
 ![Rough draft graph 1](https://dl.dropboxusercontent.com/s/hazt5jfpm6p3szu/first_second_3plus_auth.jpg?dl=0)
 ![Rough draft graph 2](https://dl.dropboxusercontent.com/s/99bgformiy7ps0f/first_third_4plus_auth.jpg?dl=0)  
-
+ 5. This draft of a graph shows the proportion of PhDs in psychology awarded to women (data from [NCES](http://1.usa.gov/1DmQpni)) compared with the proportion of unique author names that were genderized as "female" for each year since 1970:
+![Rough draft graph 3](https://dl.dropboxusercontent.com/s/z4d4g31doknc0m9/proportion%20women%20publishing%20and%20phds.png?dl=0)
 
 *OBSCURE AUTHORS:* 
  1. In papers with 4 or more authors (n = 18,201), which have both a first author and a THIRD author with a hard gender, 38.5% (7,008) of first authors are women and 43.0% (7,835) of third authors are women. **This is more promising... Get the fourth/fifth/sixth authors split up so you can look at more "obscure authorship" stuff.**  
