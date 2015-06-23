@@ -6,6 +6,7 @@ This wiki acts as a roadmap and notes repository for the project.
  * *[Basic descriptive stats](#basic-descriptive-stats)*  
 * *[Analysis ideas](#analysis-ideas)*
 * *[Topic 1: Sexism in academia](#topic-1-sexism-in-academia)*
+ * *[Stats tests](#sexism-stats-tests)*
 * *[Links](#links)*  
 
 <hr>
@@ -96,6 +97,10 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
 *OBSCURE AUTHORS:* 
  1. In papers with 4 or more authors (n = 18,201), which have both a first author and a THIRD author with a hard gender, 38.5% (7,008) of first authors are women and 43.0% (7,835) of third authors are women. **This is more promising... Get the fourth/fifth/sixth authors split up so you can look at more "obscure authorship" stuff.**  
  2. In papers with 5 or more authors (keep in mind, this is overlapping with papers with 4 or more authors!) (n = 9,005), which have both a first author and a THIRD author with a hard gender, 40.3% (3,625) of first authors are female and 45.4% (4,088) of third authors are female.
+
+###Sexism stats tests
+ 1. I ran a chi square test on the quantity of first authorships compared to third authorships for men and women in each year. The test was a contingency table chi square. It tells you whether or not the quantity of first authorships and third authorships differ from what you'd expect by chance for each sex. Here's a description: http://bit.ly/1LrSyqI
+ 2. I did a linear regression on the size of the percent difference between first and third authorships for women, against time.
 
 ##Links
 ####Lit review about relevant metascience findings and methods:
