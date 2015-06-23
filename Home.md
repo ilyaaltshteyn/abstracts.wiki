@@ -99,7 +99,9 @@ So far, I have seriously considered only 2 tools, because they are straightforwa
  2. In papers with 5 or more authors (keep in mind, this is overlapping with papers with 4 or more authors!) (n = 9,005), which have both a first author and a THIRD author with a hard gender, 40.3% (3,625) of first authors are female and 45.4% (4,088) of third authors are female.
 
 ###Sexism stats tests
- 1. I ran a chi square test on the quantity of first authorships compared to third authorships for men and women in each year. The test was a contingency table chi square. It tells you whether or not the quantity of first authorships and third authorships differ from what you'd expect by chance for each sex. Here's a description: http://bit.ly/1LrSyqI
+ 1. I ran a chi square test on the quantity of first authorships compared to third authorships for men and women in each year. The test was a contingency table chi square. It tells you whether or not the quantity of first authorships and third authorships differ from what you'd expect by chance. The test is done separately for each sex, so the expected count for the chi square test is the mean of the counts for first authorship and third authorship. 
+Here's a description: http://bit.ly/1LrSyqI
+  * One thing that might mess up the validity of the chi square here is that it's in principle possible that the same people who are in the first author position are also in the third author position. That is, the test assumes that authorship position depends only on the sex of the human being in that position.
  2. I did a linear regression on the size of the percent difference between first and third authorships for women, against time.
 
 ##Links
